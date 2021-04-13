@@ -4,4 +4,4 @@
 
 `nano crontab -e `
 
-`@reboot python3 /Documents/ 
+`@reboot python3 /Documents/ `
