@@ -5,5 +5,5 @@
 `nano crontab -e `   
 ` @reboot python3 /Documents/ `
 
-![casa](/flowRaspberry.png)
+
 
