@@ -16,4 +16,4 @@ x35
 1/35 = 0.2857
 S = 0.02857
 
-`ffmpeg -i final2.mp4 -vf "setpts=S*PTS" timelapsefinal.mp4`
+`ffmpeg -i final.mp4 -vf "setpts=S*PTS" timelapsefinal.mp4`
