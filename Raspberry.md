@@ -6,6 +6,7 @@ Una vez instalada la versión, acceder a la configuración de la raspberry y des
 `sudo raspi-config`
 
 Al hacer esto el montaje automático del USB queda deshabilitado, por lo que se debe realizar la sigueinte configuración para que se monte de forma automática (ajustar UIID y path al USB personal):
+
 `sudo nano /etc/fstab`
 
 `UUID=884cfa6c-fbea-41fe-b344-c5c87cb550c8 /media/pi/884cfa6c-fbea-41fe-b344-c5c87cb550c8 ext4 defaults 0 0`
