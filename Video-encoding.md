@@ -1,4 +1,4 @@
-Raspberry
+Cliente Raspberry
 
 At the moment the raspberry is using the integrated h264 encoder with a fr = 5 and a 1080p resolution.
 
