@@ -13,6 +13,11 @@ Al hacer esto el montaje automático del USB queda deshabilitado, por lo que se 
 
 `UUID=884cfa6c-fbea-41fe-b344-c5c87cb550c8 /media/pi/884cfa6c-fbea-41fe-b344-c5c87cb550c8 ext4 defaults 0 0`
 
+### Tconfiguración SSH:
+
+* Para la trasnferencia de archivos, se ha uso de la librería de Paramiko de python. Por ello es necesario configurar la autenticación vía SSH en la raspberry. Generando una clave pública.
+Cada vez que se encienda la raspberry es necesario añadir dicha clave pública al agent, ya que en cada reincio se ha observado qeu se pierde.
+
 ### To run the program as soon as the raspberry starts up:
 
 `nano crontab -e `   
